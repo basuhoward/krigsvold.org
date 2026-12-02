@@ -173,6 +173,28 @@ golden fruit suggests the scientific harvest of sustained, patient observation:
 the kind of longitudinal data that can only be gathered through years of
 continuous presence in a difficult environment.
 
+### The Ice Mural Coronets
+
+Above each territorial shield is a mural coronet built of ice. The material
+ties all three achievements to Antarctica and gives them a visual language
+shared across the three Westarctican dignities.
+
+Rank is expressed through the architecture and proportions of the coronets.
+In these designs, the comital coronets each span 80% of the width of their
+shields. The baronial coronet of Matikonis spans 55%. Each coronet sits clear
+of its shield, leaving a visible gap between the two.
+
+The architecture gives each coronet a character drawn from the cultural and
+linguistic origins of its territory's name. Krigsvold draws on Northern
+Germanic building and fortification traditions. Rubin de la Borbolla draws
+on Spanish architecture, particularly its Moorish influences. Matikonis draws
+on Baltic architectural traditions.
+
+Taken together, these choices give the three achievements a coherent
+Westarctican identity while allowing each coronet to express its rank and
+territorial character. The ornament carries that meaning above the shield,
+leaving the arms themselves as simple as their designs allow.
+
 ## Protocol and use
 
 The personal arms are borne in accordance with the terms of the Maltese grant.
