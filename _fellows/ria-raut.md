@@ -8,7 +8,7 @@ summary: Ria Raut is a doctoral researcher studying how tropical forests recover
 project: Raut examines the biotic and abiotic drivers of sapling recruitment in primary and regenerating forests in Sabah, Borneo.
 featured_image: /assets/img/news/2026/ria-raut-named-recipient-of-2026-count-of-krigsvold-fellowship.webp
 image_alt: Ria Raut conducting forest research
-external_url: https://github.com/riaraut7
+external_url: https://ourenvironment.berkeley.edu/people/ria-raut
 description: Ria Raut, the 2026 Count of Krigsvold Fellow, studies sapling recruitment and tropical forest recovery in Sabah, Borneo.
 ---
 
