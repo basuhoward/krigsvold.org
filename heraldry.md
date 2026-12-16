@@ -201,3 +201,18 @@ The personal arms are borne in accordance with the terms of the Maltese grant.
 The territorial designs identify the corresponding Westarctican dignities.
 They are kept visually and descriptively distinct from the documented personal
 grant so that heraldic style does not obscure heraldic provenance.
+
+## Reference artwork
+
+The following SVG files are the existing web reference illustrations.
+They are provided for inspection of the designs; availability does not
+constitute a license to reproduce them or permission to bear the arms.
+
+| Design | Reference file |
+|:--|:--|
+| Personal arms | [SVG](/assets/img/armorial/jph2.svg) |
+| Krigsvold | [SVG](/assets/img/armorial/krigsvold.svg) |
+| Rubin de la Borbolla | [SVG](/assets/img/armorial/borbolla.svg) |
+| Matikonis | [SVG](/assets/img/armorial/matikonis.svg) |
+
+For documentary references, see the [Documentary Archive](/archive/).
