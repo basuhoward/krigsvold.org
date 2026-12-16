@@ -1,6 +1,6 @@
 # Annual report series
 
-Publisher: Secretariat of Krigsvold. Series: Krigsvold Annual Reports.
+Publisher: Office of the Count of Krigsvold. Series: Krigsvold Annual Reports.
 Inaugural issue: No. 1 (2026). Stable HTML route: /reports/2026/.
 Proposed PDF route: /assets/reports/krigsvold-annual-report-2026.pdf.
 
