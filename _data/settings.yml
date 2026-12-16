@@ -47,6 +47,8 @@ main_menu_settings:
           url: /get-involved
     - title: The Record
       submenu_items:
+        - title: Publications
+          url: /publications
         - title: Annual Record
           url: /record
         - title: News
