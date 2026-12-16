@@ -2,7 +2,7 @@
 layout: page
 title: Annual Report 2026
 eyebrow: Krigsvold Annual Reports · No. 1
-description: The Secretariat's account of research support, Antarctic education, advocacy and institutional development in 2026.
+description: The Office's account of research support, Antarctic education, advocacy and institutional development in 2026.
 permalink: /reports/2026/
 featured_image: /assets/img/south-pole-monitoring-station.webp
 published: false
@@ -17,7 +17,7 @@ December 15, 2026. This draft is not the final calendar-year report.
 
 The title attracts attention; the work justifies it. Krigsvold is a symbolic
 dignity within Westarctica, not a government exercising jurisdiction over
-Antarctica. The Secretariat's work is practical: explain Antarctic science,
+Antarctica. The Office's work is practical: explain Antarctic science,
 support graduate research, and advocate for decisions grounded in evidence.
 The annual report provides a record against which those intentions can be
 judged.
@@ -76,12 +76,12 @@ modeled ice-shelf warming thresholds, and the end of new Terra data delivery
 to NSIDC.
 
 These are interpretations of scientific work by others, not original research
-conducted by the Secretariat. Each dated update is available in the
+conducted by the Office. Each dated update is available in the
 [news archive](/news/), with links to its evidence.
 
 ## Advocate: observation as infrastructure
 
-On September 2 the Secretariat issued its first formal position,
+On September 2 the Office issued its first formal position,
 [Antarctic Observation Is Global Public Infrastructure](/positions/antarctic-observation-is-global-public-infrastructure/).
 It argues for long-term funding, international coordination, documented
 continuity risks, accessible data, and support for the entire measurement
@@ -112,7 +112,7 @@ support that cycle, document research outcomes when available, maintain the
 standing scientific briefings, and develop a durable publication series
 with clear sources and correction histories.
 
-The measure of success is not how much the Secretariat says about itself,
+The measure of success is not how much the Office says about itself,
 but how much useful work it can document.
 
 ## Sources and scope
@@ -122,5 +122,5 @@ This report draws on the [Annual Record](/record/), [Fellowship](/fellowship/),
 and dated news and position statements. It reports documented activity,
 not an independently audited account of all income or expenditure.
 
-Secretariat of Krigsvold · count@krigsvold.org
+Office of the Count of Krigsvold · count@krigsvold.org
 
