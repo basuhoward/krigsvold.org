@@ -3,7 +3,7 @@
 Status: initial source audit, 2026-12-15. Working branch: feature/december-2026-review. No production changes authorized by this document.
 
 ## Baseline and preservation
-The recursive tree contained 398 entries, six posts, two fellow profiles, one position, and five subject briefings. Astro 7.3.2, Node >=24, @krigsvold/theme 2.0.0 and @krigsvold/astro 1.0.0; Cloudflare Workers is the sole publisher. Preserve the existing visual system, URLs, redirects, search, feeds, metadata, privacy/GPC, accessibility and public record. Secretariat identity is distinct from the House; no claim of sovereign jurisdiction. Preserve Explain / Support / Advocate.
+The recursive tree contained 398 entries, six posts, two fellow profiles, one position, and five subject briefings. Astro 7.3.2, Node >=24, @krigsvold/theme 2.0.0 and @krigsvold/astro 1.0.0; Cloudflare Workers is the sole publisher. Preserve the existing visual system, URLs, redirects, search, feeds, metadata, privacy/GPC, accessibility and public record. Office identity is distinct from the House; no claim of sovereign jurisdiction. Preserve Explain / Support / Advocate.
 
 ## Confirmed source findings
 - P0: _data/briefings.yml lists Polar Ecosystems and Research and Response as reviewed 2026-10-13, but both source pages and record.md document 2026-11-14 updates. Align the two index entries to the documented date; do not imply a new scientific review.
