@@ -3,7 +3,7 @@ title: Annual Record
 eyebrow: Accountability
 description: The annual record reports the Count of Krigsvold's fellowship awards, publications, activity, and priorities.
 featured_image: /assets/img/south-pole-monitoring-station.webp
-last_reviewed: 2026-11-14
+last_reviewed: 2026-12-15
 ---
 
 The annual record makes a small institution legible. It reports what Krigsvold
@@ -46,6 +46,14 @@ formal position or change the award totals.
 The [Fellowship page](/fellowship/#applications) now carries
 Westarctica's published 2027 schedule, beginning with applications opening on
 February 10. Research-outcome updates remain a priority for the next cycle.
+
+### December update — December 15, 2026
+
+The [December science update](/news/2026/12/15/december-antarctic-science-update/)
+records recent Antarctic sea-ice observations, an institutional announcement
+of modeled ice-shelf warming thresholds, and the end of new Terra science-data
+delivery to NSIDC. This is a news update, not a new formal position or a
+comprehensive re-review of the standing briefings. Award totals are unchanged.
 
 ## 2025
 
