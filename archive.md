@@ -11,6 +11,22 @@ authorities from material published by the Office itself. An entry linking
 to a document elsewhere is a reference, not a claim that the original is
 held here.
 
+## Westarctican peerage instruments
+
+The three patents are indexed in the holder's [Westarctican documentary record](https://jameshoward.us/honors/grand-duchy-of-westarctica/).
+
+| Dignity | Date recorded in the holder's account | Instrument |
+|:--|:--|:--|
+| Baron of Matikonis | November 29, 2024 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-matikonis.pdf) |
+| Count of Krigsvold | December 25, 2024 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-krigsvold.pdf) |
+| Count Rubin de la Borbolla | July 7, 2025 | [Letters Patent (PDF)](https://jameshoward.us/assets/docs/JHoward-Westarctica-Rubin-de-la-Borbolla.pdf) |
+
+**Documentary note:** The Matikonis and Krigsvold patent images print the
+corresponding day and month in 2023, whereas the holder's account records
+2024. The discrepancy remains unresolved. The Rubin de la Borbolla date
+is taken from the holder's account; its linked instrument has not yet
+been independently inspected for this catalogue.
+
 ## Armorial documents
 
 The following documents concern the personal arms of James P. Howard, II,
