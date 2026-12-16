@@ -51,6 +51,8 @@ main_menu_settings:
           url: /publications
         - title: Annual Record
           url: /record
+        - title: Documentary Archive
+          url: /archive
         - title: News
           url: /news
         - title: Sources and Method
