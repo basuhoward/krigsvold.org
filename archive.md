@@ -15,15 +15,15 @@ held here.
 
 The three patents are indexed in the holder's [Westarctican documentary record](https://jameshoward.us/honors/grand-duchy-of-westarctica/).
 
-| Dignity | Date recorded in the holder's account | Instrument |
+| Dignity | Date of instrument | Instrument |
 |:--|:--|:--|
-| Baron of Matikonis | November 29, 2024 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-matikonis.pdf) |
-| Count of Krigsvold | December 25, 2024 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-krigsvold.pdf) |
+| Baron of Matikonis | November 29, 2023 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-matikonis.pdf) |
+| Count of Krigsvold | December 25, 2023 | [Letters Patent (PDF)](https://jameshoward.us/assets/img/honors/jhoward-krigsvold.pdf) |
 | Count Rubin de la Borbolla | July 7, 2025 | [Letters Patent (PDF)](https://jameshoward.us/assets/docs/JHoward-Westarctica-Rubin-de-la-Borbolla.pdf) |
 
-**Documentary note:** The Matikonis and Krigsvold patent images print the
-corresponding day and month in 2023, whereas the holder's account records
-2024. The discrepancy remains unresolved. The Rubin de la Borbolla date
+**Documentary note:** The Matikonis and Krigsvold patents bear dates in
+2023, confirmed by the holder. The earlier 2024 dates in the holder's
+online account were erroneous. The Rubin de la Borbolla date
 is taken from the holder's account; its linked instrument has not yet
 been independently inspected for this catalogue.
 
